@@ -122,3 +122,15 @@ Every analysis response contains, in order:
 Machine-readable output is the illustrative structured report written by
 `pvagent.report.SafetyReport.write_json` / `write_xml`, schema
 `pvagent-safety-report/1`.
+
+<!-- review-case -->
+## Synthetic review pair
+
+The [record reviewer](agents/showcase_agent.py) identifies missing fields. The [handoff checker](agents/handoff.py) rejects changed IDs, findings or review status. Follow the [case skill](skills/review-reporting-provenance/SKILL.md) from the project root. Neither agent needs credentials or a network connection.
+
+<!-- report-review -->
+## Report review
+
+[Where did the report count change?](SHOWCASE.md) · [Skill](skills/check-report/SKILL.md) · [Offline reviewer](agents/report.py)
+
+Removed rows are not confirmed duplicates. Reporting counts cannot establish causality.

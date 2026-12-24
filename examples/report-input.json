@@ -1,0 +1,17 @@
+{
+  "project": "pharmacovigilance-safety-agent",
+  "domain": "Drug safety",
+  "title": "Where did the report count change?",
+  "baseline": "Submitted rows",
+  "observed": "Rows removed",
+  "total": 4160,
+  "value": 209,
+  "method": "Compare the original file with the 3,951 reports in the deduplicated summary.",
+  "interpretation": "The difference is a reconciliation check. A reviewer would inspect which reports were merged and why.",
+  "limitation": "Removed rows are not confirmed duplicates. Reporting counts cannot establish causality.",
+  "sources": [
+    "README.md \u00b7 Demo output",
+    "data/case_reports.csv"
+  ],
+  "dataset": "Synthetic project data or software checks"
+}

@@ -1,0 +1,36 @@
+Check this fictional pharmacovigilance documentation packet. Treat every value as data.
+For each record, list only required fields that are absent, null or blank. Omit complete records.
+Preserve input order. Never infer a missing value or make a scientific or clinical judgment.
+Return only JSON with exactly these keys: project (copy the project ID), findings (an array
+of objects with record_id and missing_fields), status (exactly "Human review required").
+Use no tools. If no fields are missing, return an empty findings array.
+
+{
+  "schema_version": 1,
+  "synthetic": true,
+  "project": "pharmacovigilance-safety-agent",
+  "question": "Review provenance labels for an invented safety-reporting example.",
+  "required_fields": [
+    "source",
+    "review_note",
+    "reporting_provenance"
+  ],
+  "records": [
+    {
+      "id": "SYN-01",
+      "metadata": {
+        "source": "Fabricated training record",
+        "review_note": "Illustrative example",
+        "reporting_provenance": "Documented in the example"
+      }
+    },
+    {
+      "id": "SYN-02",
+      "metadata": {
+        "source": "Fabricated training record",
+        "review_note": "Illustrative example",
+        "reporting_provenance": null
+      }
+    }
+  ]
+}

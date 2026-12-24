@@ -1,0 +1,11 @@
+{
+  "project": "pharmacovigilance-safety-agent",
+  "sources": [
+    "README.md \u00b7 Demo output",
+    "data/case_reports.csv"
+  ],
+  "status": "Human review required",
+  "count": 209,
+  "denominator": 4160,
+  "percent": 5.02
+}
